@@ -1,3 +1,5 @@
+Please go to http://rails-bestpractices.com/posts/24-move-code-into-controller
+
 Before:
 
 <pre><code>
