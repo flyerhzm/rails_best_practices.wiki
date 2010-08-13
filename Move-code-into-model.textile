@@ -1,3 +1,5 @@
+Please go to http://rails-bestpractices.com/posts/25-move-code-into-model
+
 Before:
 
 <pre><code>
