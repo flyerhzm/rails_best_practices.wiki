@@ -1,3 +1,5 @@
+Please go to http://rails-bestpractices.com/posts/6-replace-complex-creation-with-factory-method
+
 Before:
 
 <pre><code>
