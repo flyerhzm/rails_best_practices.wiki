@@ -1,3 +1,5 @@
+Please go to http://rails-bestpractices.com/posts/14-love-named_scope
+
 Before:
 
 <pre><code>
