@@ -4,12 +4,12 @@ Before:
 class PostcController < ApplicationController
   def index
     @published_posts = Post.find(:all, :conditions => { :state => 'published' },
-                                                           :limit => 10,
-                                                           :order => 'created_at desc')
+                                       :limit => 10,
+                                       :order => 'created_at desc')
 
     @draft_posts = Post.find(:all, :conditions => { :state => 'draft' },
-                                                   :limit => 10,
-                                                   :order => 'created_at desc')
+                                   :limit => 10,
+                                   :order => 'created_at desc')
   end
 end</code></pre>
 
@@ -28,9 +28,9 @@ end
 class Post < ActiveRecord::Base
 
   named_scope :published, :conditions => { :state => 'published' },
-                                            :limit => 10, :order => 'created_at desc'
+                          :limit => 10, :order => 'created_at desc'
   named_scope :draft, :conditions => { :state => 'draft' },
-                                    :limit => 10, :order => 'created_at desc'
+                      :limit => 10, :order => 'created_at desc'
 
 end
 </code></pre>
