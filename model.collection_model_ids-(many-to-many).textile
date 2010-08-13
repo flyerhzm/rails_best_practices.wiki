@@ -1,3 +1,5 @@
+Please go to http://rails-bestpractices.com/posts/8-model-collection_model_ids-many-to-many
+
 Before:
 
 <pre><code>
