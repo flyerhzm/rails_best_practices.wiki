@@ -1,0 +1,39 @@
+Before:
+
+<pre><code>
+class User < ActiveRecord::Base
+
+  validates_presence_of :cellphone
+  before_save :parse_cellphone
+
+  def parse_cellphone
+    # do something
+  end
+
+end
+</code></pre>
+
+After:
+
+<pre><code>
+module HasCellphone
+
+  def self.included(base)
+    base.validates_presence_of :cellphone
+    base.before_save :parse_cellphone
+
+    base.send(:include, InstanceMethods)
+    base.send(:extend, ClassMethods)
+  end
+
+  module InstanceMethods
+    def parse_cellphone
+      # do something
+    end
+  end
+
+  module ClassMethod
+  end
+
+end
+</code></pre>
