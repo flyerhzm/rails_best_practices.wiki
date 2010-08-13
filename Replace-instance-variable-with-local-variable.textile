@@ -1,3 +1,5 @@
+Please go to http://rails-bestpractices.com/posts/27-replace-instance-variable-with-local-variable
+
 Before:
 
 <pre><code>
