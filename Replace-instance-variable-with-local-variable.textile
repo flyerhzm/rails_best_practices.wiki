@@ -19,3 +19,9 @@ After:
 <pre><code>
 <%= render :partial => "sidebar", :locals => { :post => @post } %>
 </code></pre>
+
+This is a clean way nowadays
+
+<pre><code>
+<%= render "sidebar", :post => @post %>
+</code></pre>
