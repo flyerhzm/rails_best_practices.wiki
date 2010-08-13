@@ -1,3 +1,5 @@
+Please go to: http://rails-bestpractices.com/posts/3-use-scope-access
+
 Before:
 
 <pre><code>
