@@ -1,0 +1,19 @@
+Before:
+
+<pre><code>
+class PostsController < ApplicationController
+
+  def show
+    @post = Post.find(params[:id])
+  end
+
+end
+
+<%= render :partial => "sidebar" %>
+</code></pre>
+
+After:
+
+<pre><code>
+<%= render :partial => "sidebar", :locals => { :post => @post } %>
+</code></pre>
