@@ -3,7 +3,7 @@ Before:
 <pre><code>
 <%= select_tag :state, options_for_select( [[t(:draft), "draft"],
                                             [t(:published), "published"]],
-                                            params[:default_state] ) %>
+                                           params[:default_state] ) %>
 </code></pre>
 
 After:
