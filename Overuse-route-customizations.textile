@@ -1,0 +1,16 @@
+Before:
+
+<pre><code>
+map.resources :posts, :member => { :comments => :get,
+                                   :create_comment => :post,
+                                   :update_comment => :put,
+                                   :delete_comment => :delete }
+</code></pre>
+
+After:
+
+<pre><code>
+map.resources :posts do |post|
+  post.resources :comments
+end
+</code></pre>
