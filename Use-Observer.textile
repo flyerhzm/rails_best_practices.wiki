@@ -1,0 +1,35 @@
+Before:
+
+<pre><code>
+class Project < ActiveRecord::Base
+  after_create :send_create_notifications
+
+  private
+
+  def send_create_notifications
+    self.members.do |member|
+      ProjectMailer.deliver_notification(self, member)
+    end
+  end
+
+end
+</code></pre>
+
+After:
+
+<pre><code>
+class Project < ActiveRecord::Base
+  # nothing here
+end
+
+class ProjectNotificationObserver < ActiveRecord::Observer
+  observe Project
+
+  def after_create(project)
+    project.members.each do |member|
+      ProjectMailer.deliver_notice(project, member)
+    end
+  end
+
+end
+</code></pre>
