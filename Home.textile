@@ -7,8 +7,7 @@
 ## [-"Replace Complex Creation with Factory Method":http://wiki.github.com/flyerhzm/rails_best_practices/replace-complex-creation-with-factory-method-]
 ## [-"Move Model Logic into the Model":http://wiki.github.com/flyerhzm/rails_best_practices/move-model-logic-into-the-model-]
 ## "model.collection_model_ids (many-to-many)":http://wiki.github.com/flyerhzm/rails_best_practices/modelcollection_model_ids-many-to-many
-## "Nested Model Forms":http://wiki.github.com/flyerhzm/rails_best_practices/nested-model-forms (one-to-one)
-## "Nested Model Forms":http://wiki.github.com/flyerhzm/rails_best_practices/nested-model-forms (one-to-many)
+## "Nested Model Forms":http://wiki.github.com/flyerhzm/rails_best_practices/nested-model-forms
 
 * Lesson 2. RESTful Conventions
 ## [-"Overuse route customizations":http://wiki.github.com/flyerhzm/rails_best_practices/overuse-route-customizations-]
