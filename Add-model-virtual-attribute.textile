@@ -1,3 +1,5 @@
+Please go to http://rails-bestpractices/posts/4-add-model-virtual-attribute
+
 Before:
 
 <pre><code>
