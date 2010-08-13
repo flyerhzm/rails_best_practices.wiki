@@ -1,7 +1,7 @@
 Before:
 
 <pre><code>
-class PostcController < ApplicationController
+class PostsController < ApplicationController
   def index
     @published_posts = Post.find(:all, :conditions => { :state => 'published' },
                                        :limit => 10,
