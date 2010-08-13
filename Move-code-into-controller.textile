@@ -1,0 +1,21 @@
+Before:
+
+<pre><code>
+<% @posts = Post.find(:all) %>
+<% @posts.each do |post| %>
+  <%=h post.title %>
+  <%=h post.content %>
+<% end %>
+</code></pre>
+
+After:
+
+<pre><code>
+class PostsController < ApplicationController
+
+  def index
+    @posts = Post.find(:all)
+  end
+
+end
+</code></pre>
