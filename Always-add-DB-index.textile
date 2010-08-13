@@ -1,3 +1,5 @@
+Please go to http://rails-bestpractices.com/posts/21-always-add-db-index
+
 Before:
 
 <pre><code>
