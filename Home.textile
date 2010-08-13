@@ -34,7 +34,7 @@
 
 * Lesson 6. View
 ## [-"Move code into controller":http://wiki.github.com/flyerhzm/rails_best_practices/move-code-into-controller-]
-## "Move code into model":http://wiki.github.com/flyerhzm/rails_best_practices/move-code-into-model
+## [-"Move code into model":http://wiki.github.com/flyerhzm/rails_best_practices/move-code-into-model-]
 ## [-"Move code into helper":http://wiki.github.com/flyerhzm/rails_best_practices/move-code-into-helper-]
 ## [-"Replace instance variable with local variable":http://wiki.github.com/flyerhzm/rails_best_practices/replace-instance-variable-with-local-variable-]
 ## [-Use Form Builder-] # not implement, use http://github.com/justinfrench/formtastic
