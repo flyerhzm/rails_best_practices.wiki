@@ -1,3 +1,5 @@
+Please go to http://rails-bestpractices.com/posts/7-move-model-logic-into-the-model
+
 Before:
 
 <pre><code>
