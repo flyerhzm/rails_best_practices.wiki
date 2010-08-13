@@ -1,0 +1,21 @@
+Before:
+
+<pre><code>
+map.resources :posts do |post|
+  post.resources :comments do |comment|
+    comment.resources :favorites
+  end
+end
+</code></pre>
+
+After:
+
+<pre><code>
+map.resources :post do |post|
+  post.resources :comments
+end
+
+map.resources :comments do |comment|
+  comment.resources :favorites
+end
+</code></pre>
