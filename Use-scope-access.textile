@@ -1,0 +1,29 @@
+Before:
+
+<pre><code>
+class PostsController < ApplicationController
+
+  def edit
+    @post = Post.find(params[:id])
+
+    if @post.user != current_user
+      flash[:warning] = 'Access denied'
+      redirect_to posts_url
+    end
+  end
+
+end
+</code></pre>
+
+After:
+
+<pre><code>
+class PostsController < ApplicationController
+
+  def edit
+    # raise RecordNotFound exception (404 error) if not found
+    @post = current_user.posts.find(params[:id])
+  end
+
+end
+</code></pre>
