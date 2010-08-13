@@ -15,7 +15,7 @@ After:
 <pre><code>
 class Invoice < ActiveRecord::Base
   belongs_to :user
-  deledate :name, :address, :cellphone, :to => :user, :prefix => true
+  delegate :name, :address, :cellphone, :to => :user, :prefix => true
 end
 
 <%= @invoice.user_name %>
