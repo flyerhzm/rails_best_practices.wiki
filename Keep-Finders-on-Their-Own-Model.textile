@@ -1,0 +1,48 @@
+Before:
+
+<pre><code>
+class Post < ActiveRecord::Base
+  has_many :comments
+
+  def find_valid_comments
+    self.comment.find(:all, :conditions => {:is_spam => false},
+                            :limit => 10)
+  end
+
+end
+
+class Comment < ActiveRecord::Base
+  belongs_to :post
+end
+
+class CommentsController < ApplicationController
+
+  def index
+    @comments = @post.find_valid_comments
+  end
+
+end
+</code></pre>
+
+After:
+
+<pre><code>
+class Post < ActiveRecord::Base
+  has_many :comments
+end
+
+class Comment < ActiveRecord::Base
+  belongs_to :post
+
+  named_scope :only_valid, :conditions => { :is_spam => false }
+  named_scope :limit, lambda { |size| { :limit => size } }
+end
+
+class CommentsController < ApplicationController
+
+  def index
+    @comments = @post.comments.only_valid.limit(10)
+  end
+
+end
+</code></pre>
