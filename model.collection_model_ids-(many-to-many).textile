@@ -43,7 +43,7 @@ After:
     <%= check_box_tag 'user[role_ids][]', role.id, @user.roles.include?(role) %>
     <%= role.name %>
   <% end %>
-  <%= hidden_field_tag 'user[roles][]', '' %>
+  <%= hidden_field_tag 'user[role_ids][]', '' %>
 <% end %>
 
 class UsersController < ApplicationController
