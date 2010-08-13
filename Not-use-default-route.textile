@@ -1,0 +1,19 @@
+Before:
+
+<pre><code>
+map.resources :posts, :member => { :push => :post }
+
+map.connect ':controller/:action/:id'
+map.connect ':controller/:action/:id.:format'
+</code></pre>
+
+After:
+
+<pre><code>
+map.resources :posts, :member => { :push => :post }
+
+#map.connect ':controller/:action/:id'
+#map.connect ':controller/:action/:id.:format'
+
+map.connect 'special/:action/:id', :controller => 'special'
+</code></pre>
