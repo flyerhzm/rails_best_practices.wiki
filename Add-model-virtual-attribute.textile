@@ -9,8 +9,8 @@ class UsersController < ApplicationController
 
   def create
     @user = User.new(params[:user])
-    @user.first_name = params[:full_name]).split(' ', 2).first
-    @user.last_name = params[:full_name]).split(' ', 2).last
+    @user.first_name = params([:full_name]).split(' ', 2).first
+    @user.last_name = params([:full_name]).split(' ', 2).last
     @user.save
   end
 
