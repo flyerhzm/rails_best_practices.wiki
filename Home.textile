@@ -1,4 +1,4 @@
-Please go to [-"http://rails-bestpractices.com":http://rails-bestpractices.com-]
+Please go to "http://rails-bestpractices.com":http://rails-bestpractices.com
 
 * Lesson 1. Move code from Controller to Model
 ## [-"Move finder to named_scope":http://wiki.github.com/flyerhzm/rails_best_practices/move-finder-to-named_scope-]
