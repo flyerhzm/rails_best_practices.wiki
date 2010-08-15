@@ -1,4 +1,4 @@
-Please go to http://rails-bestpractices.com/posts/27-replace-instance-variable-with-local-variable
+Please go to "http://rails-bestpractices.com/posts/27-replace-instance-variable-with-local-variable":http://rails-bestpractices.com/posts/27-replace-instance-variable-with-local-variable
 
 Before:
 

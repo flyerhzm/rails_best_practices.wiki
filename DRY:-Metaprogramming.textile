@@ -1,4 +1,4 @@
-Please go to http://rails-bestpractices.com/posts/16-dry-metaprogramming
+Please go to "http://rails-bestpractices.com/posts/16-dry-metaprogramming":http://rails-bestpractices.com/posts/16-dry-metaprogramming
 
 Before:
 

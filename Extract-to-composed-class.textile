@@ -1,4 +1,4 @@
-Please go to http://rails-bestpractices.com/posts/18-extract-to-composed-class
+Please go to "http://rails-bestpractices.com/posts/18-extract-to-composed-class":http://rails-bestpractices.com/posts/18-extract-to-composed-class
 
 Before:
 

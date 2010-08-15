@@ -1,3 +1,5 @@
+Please go to: "http://rails-bestpractices.com/posts/5-use-model-callback":http://rails-bestpractices.com/posts/5-use-model-callback
+
 Before:
 
 <pre><code>

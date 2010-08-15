@@ -1,4 +1,4 @@
-Please go to http://rails-bestpractices.com/posts/1-move-finder-to-named_scope
+Please go to "http://rails-bestpractices.com/posts/1-move-finder-to-named_scope":http://rails-bestpractices.com/posts/1-move-finder-to-named_scope
 
 Before:
 

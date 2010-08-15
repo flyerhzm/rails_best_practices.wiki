@@ -1,4 +1,4 @@
-Please go to http://rails-bestpractices.com/posts/22-use-before_filter
+Please go to "http://rails-bestpractices.com/posts/22-use-before_filter":http://rails-bestpractices.com/posts/22-use-before_filter
 
 Before:
 

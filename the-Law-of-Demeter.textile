@@ -1,4 +1,4 @@
-Please go to http://rails-bestpractices.com/posts/15-the-law-of-demeter
+Please go to "http://rails-bestpractices.com/posts/15-the-law-of-demeter":http://rails-bestpractices.com/posts/15-the-law-of-demeter
 
 Before:
 

@@ -1,4 +1,4 @@
-Please go to http://rails-bestpractices.com/posts/17-extract-into-module
+Please go to "http://rails-bestpractices.com/posts/17-extract-into-module":http://rails-bestpractices.com/posts/17-extract-into-module
 
 Before:
 

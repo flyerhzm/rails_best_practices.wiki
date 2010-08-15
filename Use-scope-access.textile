@@ -1,4 +1,4 @@
-Please go to: http://rails-bestpractices.com/posts/3-use-scope-access
+Please go to: "http://rails-bestpractices.com/posts/3-use-scope-access":http://rails-bestpractices.com/posts/3-use-scope-access
 
 Before:
 

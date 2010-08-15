@@ -1,4 +1,4 @@
-Please go to http://rails-bestpractices.com/posts/12-not-use-default-route
+Please go to "http://rails-bestpractices.com/posts/12-not-use-default-route":http://rails-bestpractices.com/posts/12-not-use-default-route
 
 Before:
 

@@ -1,4 +1,4 @@
-Please go to: http://rails-bestpractices.com/posts/10-overuse-route-customizations
+Please go to: "http://rails-bestpractices.com/posts/10-overuse-route-customizations":http://rails-bestpractices.com/posts/10-overuse-route-customizations
 
 Before:
 

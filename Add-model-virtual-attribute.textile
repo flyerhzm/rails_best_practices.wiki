@@ -1,4 +1,4 @@
-Please go to http://rails-bestpractices/posts/4-add-model-virtual-attribute
+Please go to "http://rails-bestpractices/posts/4-add-model-virtual-attribute":http://rails-bestpractices/posts/4-add-model-virtual-attribute
 
 Before:
 

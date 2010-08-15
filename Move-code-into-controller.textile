@@ -1,4 +1,4 @@
-Please go to http://rails-bestpractices.com/posts/24-move-code-into-controller
+Please go to "http://rails-bestpractices.com/posts/24-move-code-into-controller":http://rails-bestpractices.com/posts/24-move-code-into-controller
 
 Before:
 

@@ -1,4 +1,4 @@
-Please go to http://rails-bestpractices.com/posts/2-use-model-association
+Please go to "http://rails-bestpractices.com/posts/2-use-model-association":http://rails-bestpractices.com/posts/2-use-model-association
 
 Before:
 

@@ -1,4 +1,4 @@
-Please go to http://rails-bestpractices.com/posts/20-isolating-seed-data
+Please go to "http://rails-bestpractices.com/posts/20-isolating-seed-data":http://rails-bestpractices.com/posts/20-isolating-seed-data
 
 Before:
 

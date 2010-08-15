@@ -1,4 +1,4 @@
-Please go to http://rails-bestpractices.com/posts/13-keep-finders-on-their-own-model
+Please go to "http://rails-bestpractices.com/posts/13-keep-finders-on-their-own-model":http://rails-bestpractices.com/posts/13-keep-finders-on-their-own-model
 
 Before:
 

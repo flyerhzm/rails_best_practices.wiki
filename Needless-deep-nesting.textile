@@ -1,4 +1,4 @@
-Please go to http://rails-bestpractices.com/posts/11-needless-deep-nesting
+Please go to "http://rails-bestpractices.com/posts/11-needless-deep-nesting":http://rails-bestpractices.com/posts/11-needless-deep-nesting
 
 Before:
 

@@ -1,4 +1,4 @@
-Please go to http://rails-bestpractices.com/posts/19-use-observer
+Please go to "http://rails-bestpractices.com/posts/19-use-observer":http://rails-bestpractices.com/posts/19-use-observer
 
 Before:
 
