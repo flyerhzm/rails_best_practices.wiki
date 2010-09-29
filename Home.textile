@@ -40,3 +40,6 @@ Please go to "http://rails-bestpractices.com":http://rails-bestpractices.com
 ## [-"Replace instance variable with local variable":http://github.com/flyerhzm/rails_best_practices/wiki/Replace-instance-variable-with-local-variable-]
 ## [-Use Form Builder-] # not implement, use http://github.com/justinfrench/formtastic
 ## [-Organize Helper files-] # not implement, it's rails default behaviour
+
+* Deploy
+## [-"Dry bundler in capistrano":http://github.com/flyerhzm/rails_best_practices/wiki/Dry-bundler-in-capistrano-]
