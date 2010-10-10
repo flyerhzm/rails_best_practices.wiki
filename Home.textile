@@ -28,6 +28,7 @@ Please go to "http://rails-bestpractices.com":http://rails-bestpractices.com
 * Migration
 ## [-"Isolating Seed Data":http://github.com/flyerhzm/rails_best_practices/wiki/Isolating-Seed-Data-]
 ## [-"Always add DB index":http://github.com/flyerhzm/rails_best_practices/wiki/Always-add-DB-index-]
+## [-"Use Say with Time in Migrations":http://github.com/flyerhzm/rails_best_practices/wiki/Use-Say-with-Time-in-Migrations-]
 
 * Controller
 ## [-"Use before_filter":http://github.com/flyerhzm/rails_best_practices/wiki/Use-before_filter-]

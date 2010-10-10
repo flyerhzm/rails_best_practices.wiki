@@ -1,0 +1,26 @@
+Please go to "http://rails-bestpractices.com/posts/46-use-say-and-say_with_time-in-migrations-to-make-a-useful-migration-log":http://rails-bestpractices.com/posts/46-use-say-and-say_with_time-in-migrations-to-make-a-useful-migration-log
+
+Before:
+
+<pre><code>
+def self.up
+  User.find_each do |user|
+    user.first_name, user.last_name = user.full_name.split(' ')
+    user.save
+  end
+end
+</code></pre>
+
+After:
+
+<pre><code>
+def self.up
+  say_with_time("Initialize first_name and last_name for users") do
+    User.find_each do |user|
+      user.first_name, user.last_name = user.full_name.split(' ')
+      user.save
+      say(user.id + " was updated.")
+    end
+  end
+end
+</code></pre>
