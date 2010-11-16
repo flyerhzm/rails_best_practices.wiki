@@ -1,0 +1,17 @@
+Please go to "http://rails-bestpractices.com/posts/56-use-query-attribute":http://rails-bestpractices.com/posts/56-use-query-attribute
+
+Before:
+
+<pre><code>
+<% if @user.login.blank? %>
+  <%= link_to 'login', new_session_path %>
+<% end %>
+</code></pre>
+
+After:
+
+<pre><code>
+<% unless @user.login? %>
+  <%= link_to 'login', new_session_path %>
+<% end %>
+</code></pre>
