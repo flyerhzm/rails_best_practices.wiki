@@ -24,6 +24,7 @@ Please go to "http://rails-bestpractices.com":http://rails-bestpractices.com
 ## "Extract into Module":http://github.com/flyerhzm/rails_best_practices/wiki/Extract-into-Module
 ## "Extract to composed class":http://github.com/flyerhzm/rails_best_practices/wiki/Extract-to-composed-class
 ## [-"Use Observer":http://github.com/flyerhzm/rails_best_practices/wiki/Use-Observer-]
+## [-"Use Attribute Query":http://github.com/flyerhzm/rails_best_practices/wiki/Use-Query-Attribute-]
 
 * Migration
 ## [-"Isolating Seed Data":http://github.com/flyerhzm/rails_best_practices/wiki/Isolating-Seed-Data-]
