@@ -2,59 +2,65 @@ Please go to "http://rails-bestpractices.com/posts/8-model-collection_model_ids-
 
 Before:
 
-&lt;pre&gt;&lt;code&gt;
-class User &lt; ActiveRecord::Base
+```ruby
+class User < ActiveRecord::Base
   has_many :user_role_relationships
-  has_many :roles, :through =&gt; :user_role_relationships
+  has_many :roles, :through => :user_role_relationships
 end
 
-class UserRoleRelationship &lt; ActiveRecord::Base
+class UserRoleRelationship < ActiveRecord::Base
   belongs_to :user
   belongs_to :role
 end
 
-class Role &lt; ActiveRecord::Base
+class Role<ActiveRecord::Base
 end
+```
 
-&lt;% form_for @user do |f| %&gt;
-  &lt;%= f.text_field :email %&gt;
-  &lt;% Role.all.each |role| %&gt;
-    &lt;%= check_box_tag 'role_id[]', role.id, @user.roles.include?(role) %&gt;
-    &lt;%= role.name %&gt;
-  &lt;% end %&gt;
-&lt;% end %&gt;
+```erb
+  <% form_for @user do |f| %>
+    <%= f.text_field :email %>
+    <% Role.all.each |role| %>
+      <%= check_box_tag 'role_id[]', role.id, @user.roles.include?(role) %>
+      <%= role.name %>
+    <% end %>
+  <% end %>
+```
 
-class UsersController &lt; ApplicationController
+```ruby
+  class UsersController < ApplicationController
 
-  def update
-    @user = User.find(params[:id])
-    if @user.update_attributes(params[:user])
-      @user.roles.delete_all
-      (params[:role_id] || []).each { |i| @user.roles &lt;&lt; Role.find(i) }
+    def update
+      @user = User.find(params[:id])
+      if @user.update_attributes(params[:user])
+        @user.roles.delete_all
+        (params[:role_id] || []).each { |i| @user.roles << Role.find(i) }
+      end
     end
-  end
 
-end
-&lt;/code&gt;&lt;/pre&gt;
+  end
+```
 
 After:
 
-&lt;pre&gt;&lt;code&gt;
-&lt;% form_for @user do |f| %&gt;
-  &lt;% Role.all.each |role| %&gt;
-    &lt;%= check_box_tag 'user[role_ids][]', role.id, @user.roles.include?(role) %&gt;
-    &lt;%= role.name %&gt;
-  &lt;% end %&gt;
-  &lt;%= hidden_field_tag 'user[role_ids][]', '' %&gt;
-&lt;% end %&gt;
+```erb
+  <% form_for @user do |f| %>
+    <% Role.all.each |role| %>
+      <%= check_box_tag 'user[role_ids][]', role.id, @user.roles.include?(role) %>
+      <%= role.name %>
+    <% end %>
+    <%= hidden_field_tag 'user[role_ids][]', '' %>
+  <% end %>
+```
 
-class UsersController &lt; ApplicationController
+```ruby
+  class UsersController < ApplicationController
 
-  def update
-    @user = User.find(params[:id])
-    @user.update_attributes(params[:user])
-    # the same as @user.role_ids = params[:user][:role_ids]
+    def update
+      @user = User.find(params[:id])
+      @user.update_attributes(params[:user])
+      # the same as @user.role_ids = params[:user][:role_ids]
+    end
+
   end
-
-end
-&lt;/code&gt;&lt;/pre&gt;
+```
