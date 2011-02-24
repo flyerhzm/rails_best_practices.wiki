@@ -27,7 +27,7 @@ Please go to "https://rails-bestpractices.com":https://rails-bestpractices.com
 ## [-"Use Attribute Query":https://github.com/flyerhzm/rails_best_practices/wiki/Use-Query-Attribute-]
 
 * Mailer
-## [-"Use multipart/alternative as content_type of email":https://github.com/flyerhzm/rails_best_practices/wiki/Use-multipart-alternatvie-as-content-type-of-email-]
+## [-"Use multipart/alternative as content_type of email":https://github.com/flyerhzm/rails_best_practices/wiki/Use-multipart-alternative-as-content-type-of-email-]
 
 * Migration
 ## [-"Isolating Seed Data":https://github.com/flyerhzm/rails_best_practices/wiki/Isolating-Seed-Data-]
