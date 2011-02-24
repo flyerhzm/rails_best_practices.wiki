@@ -1,0 +1,2 @@
+Please go to "http://rails-bestpractices.com/posts/60-remove-trailing-whitespace":http://rails-bestpractices.com/posts/60-remove-trailing-whitespace
+

@@ -1,47 +1,53 @@
-Please go to "http://rails-bestpractices.com":http://rails-bestpractices.com
+Please go to "https://rails-bestpractices.com":https://rails-bestpractices.com
 
 * Move code from Controller to Model
-## [-"Move finder to named_scope":http://github.com/flyerhzm/rails_best_practices/wiki/Move-finder-to-named_scope-]
-## [-"Use model association":http://github.com/flyerhzm/rails_best_practices/wiki/Use-model-association-]
-## [-"Use scope access":http://github.com/flyerhzm/rails_best_practices/wiki/Use-scope-access-]
-## [-"Add model virtual attribute":http://github.com/flyerhzm/rails_best_practices/wiki/Add-model-virtual-attribute-]
-## "Use model callback":http://github.com/flyerhzm/rails_best_practices/wiki/Use-model-callback
-## [-"Replace Complex Creation with Factory Method":http://github.com/flyerhzm/rails_best_practices/wiki/Replace-Complex-Creation-with-Factory-Method-]
-## [-"Move Model Logic into the Model":http://github.com/flyerhzm/rails_best_practices/wiki/Move-Model-Logic-into-the-Model-]
-## "model.collection_model_ids (many-to-many)":http://github.com/flyerhzm/rails_best_practices/wiki/model.collection_model_ids-(many-to-many)
-## "Nested Model Forms":http://github.com/flyerhzm/rails_best_practices/wiki/Nested-Model-Forms
+## [-"Move finder to named_scope":https://github.com/flyerhzm/rails_best_practices/wiki/Move-finder-to-named_scope-]
+## [-"Use model association":https://github.com/flyerhzm/rails_best_practices/wiki/Use-model-association-]
+## [-"Use scope access":https://github.com/flyerhzm/rails_best_practices/wiki/Use-scope-access-]
+## [-"Add model virtual attribute":https://github.com/flyerhzm/rails_best_practices/wiki/Add-model-virtual-attribute-]
+## "Use model callback":https://github.com/flyerhzm/rails_best_practices/wiki/Use-model-callback
+## [-"Replace Complex Creation with Factory Method":https://github.com/flyerhzm/rails_best_practices/wiki/Replace-Complex-Creation-with-Factory-Method-]
+## [-"Move Model Logic into the Model":https://github.com/flyerhzm/rails_best_practices/wiki/Move-Model-Logic-into-the-Model-]
+## "model.collection_model_ids (many-to-many)":https://github.com/flyerhzm/rails_best_practices/wiki/model.collection_model_ids-(many-to-many)
+## "Nested Model Forms":https://github.com/flyerhzm/rails_best_practices/wiki/Nested-Model-Forms
 
 * RESTful Conventions
-## [-"Overuse route customizations":http://github.com/flyerhzm/rails_best_practices/wiki/Overuse-route-customizations-]
-## [-"Needless deep nesting":http://github.com/flyerhzm/rails_best_practices/wiki/Needless-deep-nesting-]
-## [-"Not use default route":http://github.com/flyerhzm/rails_best_practices/wiki/Not-use-default-route-]
+## [-"Overuse route customizations":https://github.com/flyerhzm/rails_best_practices/wiki/Overuse-route-customizations-]
+## [-"Needless deep nesting":https://github.com/flyerhzm/rails_best_practices/wiki/Needless-deep-nesting-]
+## [-"Not use default route":https://github.com/flyerhzm/rails_best_practices/wiki/Not-use-default-route-]
 
 * Model
-## [-"Keep Finders on Their Own Model":http://github.com/flyerhzm/rails_best_practices/wiki/Keep-Finders-on-Their-Own-Model-]
-## [-"Love named_scope":http://github.com/flyerhzm/rails_best_practices/wiki/Love-named_scope-] # same as Move finder to named_scope
-## [-"the Law of Demeter":http://github.com/flyerhzm/rails_best_practices/wiki/the-Law-of-Demeter-]
-## "DRY: metaprogramming":http://github.com/flyerhzm/rails_best_practices/wiki/DRY:-Metaprogramming
-## "Extract into Module":http://github.com/flyerhzm/rails_best_practices/wiki/Extract-into-Module
-## "Extract to composed class":http://github.com/flyerhzm/rails_best_practices/wiki/Extract-to-composed-class
-## [-"Use Observer":http://github.com/flyerhzm/rails_best_practices/wiki/Use-Observer-]
-## [-"Use Attribute Query":http://github.com/flyerhzm/rails_best_practices/wiki/Use-Query-Attribute-]
+## [-"Keep Finders on Their Own Model":https://github.com/flyerhzm/rails_best_practices/wiki/Keep-Finders-on-Their-Own-Model-]
+## [-"Love named_scope":https://github.com/flyerhzm/rails_best_practices/wiki/Love-named_scope-] # same as Move finder to named_scope
+## [-"the Law of Demeter":https://github.com/flyerhzm/rails_best_practices/wiki/the-Law-of-Demeter-]
+## "DRY: metaprogramming":https://github.com/flyerhzm/rails_best_practices/wiki/DRY:-Metaprogramming
+## "Extract into Module":https://github.com/flyerhzm/rails_best_practices/wiki/Extract-into-Module
+## "Extract to composed class":https://github.com/flyerhzm/rails_best_practices/wiki/Extract-to-composed-class
+## [-"Use Observer":https://github.com/flyerhzm/rails_best_practices/wiki/Use-Observer-]
+## [-"Use Attribute Query":https://github.com/flyerhzm/rails_best_practices/wiki/Use-Query-Attribute-]
+
+* Mailer
+## [="Use multipart/alternative as content_type of email":https://github.com/flyerhzm/rails_best_practices/wiki/Use-multipart-alternatvie-as-content-type-of-email-]
 
 * Migration
-## [-"Isolating Seed Data":http://github.com/flyerhzm/rails_best_practices/wiki/Isolating-Seed-Data-]
-## [-"Always add DB index":http://github.com/flyerhzm/rails_best_practices/wiki/Always-add-DB-index-]
-## [-"Use Say with Time in Migrations":http://github.com/flyerhzm/rails_best_practices/wiki/Use-Say-with-Time-in-Migrations-]
+## [-"Isolating Seed Data":https://github.com/flyerhzm/rails_best_practices/wiki/Isolating-Seed-Data-]
+## [-"Always add DB index":https://github.com/flyerhzm/rails_best_practices/wiki/Always-add-DB-index-]
+## [-"Use Say with Time in Migrations":https://github.com/flyerhzm/rails_best_practices/wiki/Use-Say-with-Time-in-Migrations-]
 
 * Controller
-## [-"Use before_filter":http://github.com/flyerhzm/rails_best_practices/wiki/Use-before_filter-]
-## [-DRY Controller-] # not implement, use http://github.com/josevalim/inherited_resources
+## [-"Use before_filter":https://github.com/flyerhzm/rails_best_practices/wiki/Use-before_filter-]
+## [-DRY Controller-] # not implement, use https://github.com/josevalim/inherited_resources
 
 * View
-## [-"Move code into controller":http://github.com/flyerhzm/rails_best_practices/wiki/Move-code-into-controller-]
-## [-"Move code into model":http://github.com/flyerhzm/rails_best_practices/wiki/Move-code-into-model-]
-## [-"Move code into helper":http://github.com/flyerhzm/rails_best_practices/wiki/Move-code-into-helper-]
-## [-"Replace instance variable with local variable":http://github.com/flyerhzm/rails_best_practices/wiki/Replace-instance-variable-with-local-variable-]
-## [-Use Form Builder-] # not implement, use http://github.com/justinfrench/formtastic
+## [-"Move code into controller":https://github.com/flyerhzm/rails_best_practices/wiki/Move-code-into-controller-]
+## [-"Move code into model":https://github.com/flyerhzm/rails_best_practices/wiki/Move-code-into-model-]
+## [-"Move code into helper":https://github.com/flyerhzm/rails_best_practices/wiki/Move-code-into-helper-]
+## [-"Replace instance variable with local variable":https://github.com/flyerhzm/rails_best_practices/wiki/Replace-instance-variable-with-local-variable-]
+## [-Use Form Builder-] # not implement, use https://github.com/justinfrench/formtastic
 ## [-Organize Helper files-] # not implement, it's rails default behaviour
 
 * Deploy
-## [-"Dry bundler in capistrano":http://github.com/flyerhzm/rails_best_practices/wiki/Dry-bundler-in-capistrano-]
+## [-"Dry bundler in capistrano":https://github.com/flyerhzm/rails_best_practices/wiki/Dry-bundler-in-capistrano-]
+
+* Other
+## [-"Remove Trailing Whitespace":https://github.com/flyerhzm/rails_best_practices/wiki/Remove-trailing-whitespace-]

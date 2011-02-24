@@ -1,0 +1,2 @@
+Please go to "http://rails-bestpractices.com/posts/41-use-multipart-alternative-as-content_type-of-email":http://rails-bestpractices.com/posts/41-use-multipart-alternative-as-content_type-of-email
+
