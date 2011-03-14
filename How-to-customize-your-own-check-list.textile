@@ -1,4 +1,4 @@
-For example, if we want to add your own check "not to use RAILS_ROOT".
+For example, if we want to add our own check "Not Use RAILS_ROOT".
 
 1. add a rspec for the check first at <code>rspec/rails_best_practices/plugins/reviews/not_use_rails_root_review_rspec.rb</code>
 
@@ -35,6 +35,8 @@ describe RailsBestPractices::Plugins::Reviews::NotUseRailsRootReview do
   end
 end
 </code></pre>
+
+for your tests, you should at least write two cases, one is violation case, the other is correct one.
 
 2. add a skeleton check file at <code>lib/rails_best_practices/plugins/reviews/not_use_rails_root_review.rb</code>
 
@@ -82,7 +84,7 @@ Finished in 0.7679 seconds
 2 examples, 1 failure
 </code></pre>
 
-as I add the debug method, you will see the sexp nodes the rails_best_practices are parsing. As you seen, I only interested in node s(:const, RAILS_ROOT).
+as I add the debug method, you will see what sexp nodes the rails_best_practices are parsing. In this example, I am only interested in node s(:const, RAILS_ROOT).
 
 4. so I change the implementation of <code>lib/rails_best_practices/plugins/reviews/not_use_rails_root_review.rb</code>
 
@@ -108,6 +110,11 @@ module RailsBestPractices
   end
 end
 </code></pre>
+
+<code>interesting_nodes</code> indicates what sexp node types this check file is interested.
+<code>interesting_files</code> indicates what files the check file is interested, default is all files.
+<code>start_xxx(node)</code> will be executed at the beginning of parsing xxx node type.
+<code>end_xxx(node)</code> will be executed at the end of parsing xxx node type.
 
 5. run <code>rspec spec/rails_best_practices/plugins/reviews/not_use_rails_root_review_spec.rb</code> again, you will see the tests passed.
 
