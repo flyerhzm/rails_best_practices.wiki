@@ -1,5 +1,7 @@
 Please go to "https://rails-bestpractices.com":https://rails-bestpractices.com
 
+"How to customize your own check list?":https://github.com/flyerhzm/rails_best_practices/wiki/How-to-customize-your-own-check-list
+
 * Move code from Controller to Model
 ## [-"Move finder to named_scope":https://github.com/flyerhzm/rails_best_practices/wiki/Move-finder-to-named_scope-]
 ## [-"Use model association":https://github.com/flyerhzm/rails_best_practices/wiki/Use-model-association-]
