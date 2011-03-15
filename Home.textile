@@ -1,6 +1,6 @@
 Please go to "https://rails-bestpractices.com":https://rails-bestpractices.com
 
-"How to customize your own check list?":https://github.com/flyerhzm/rails_best_practices/wiki/How-to-customize-your-own-check-list
+"How to write your own check list?":https://github.com/flyerhzm/rails_best_practices/wiki/How-to-write-your-own-check-list
 
 **Default Check list:**
 

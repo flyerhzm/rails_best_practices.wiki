@@ -1,6 +1,8 @@
 For example, if we want to add our own check "Not Use RAILS_ROOT".
 
-1. add a rspec for the check first at <code>rspec/rails_best_practices/plugins/reviews/not_use_rails_root_review_rspec.rb</code>
+1. add rails_best_practics to your Gemfile, it would be better to put it into test group.
+
+2. add a rspec for the check first at <code>rspec/rails_best_practices/plugins/reviews/not_use_rails_root_review_rspec.rb</code>
 
 <pre><code>
 require 'spec_helper'
@@ -38,7 +40,7 @@ end
 
 for your tests, you should at least write two cases, one is violation case, the other is correct one.
 
-2. add a skeleton check file at <code>lib/rails_best_practices/plugins/reviews/not_use_rails_root_review.rb</code>
+3. add a skeleton check file at <code>lib/rails_best_practices/plugins/reviews/not_use_rails_root_review.rb</code>
 
 <pre><code>
 # encoding: utf-8
@@ -58,7 +60,7 @@ end
 
 the debug method will output some useful debug info, I'm sure you will like it.
 
-3. run <code>rspec spec/rails_best_practices/plugins/reviews/not_use_rails_root_review_spec.rb</code>, you will see the tests failure.
+4. run <code>rspec spec/rails_best_practices/plugins/reviews/not_use_rails_root_review_spec.rb</code>, you will see the tests failure.
 
 <pre><code>
 RailsBestPractices::Plugins::Reviews::NotUseRailsRootReview
@@ -86,7 +88,7 @@ Finished in 0.7679 seconds
 
 as I add the debug method, you will see what sexp nodes the rails_best_practices are parsing. In this example, I am only interested in node s(:const, RAILS_ROOT).
 
-4. so I change the implementation of <code>lib/rails_best_practices/plugins/reviews/not_use_rails_root_review.rb</code>
+5. so I change the implementation of <code>lib/rails_best_practices/plugins/reviews/not_use_rails_root_review.rb</code>
 
 <pre><code>
 # encoding: utf-8
@@ -116,7 +118,7 @@ end
 <code>start_xxx(node)</code> will be executed at the beginning of parsing xxx node type.
 <code>end_xxx(node)</code> will be executed at the end of parsing xxx node type.
 
-5. run <code>rspec spec/rails_best_practices/plugins/reviews/not_use_rails_root_review_spec.rb</code> again, you will see the tests passed.
+6. run <code>rspec spec/rails_best_practices/plugins/reviews/not_use_rails_root_review_spec.rb</code> again, you will see the tests passed.
 
 <pre><code>
 RailsBestPractices::Plugins::Reviews::NotUseRailsRootReview
@@ -127,4 +129,4 @@ Finished in 0.91176 seconds
 2 examples, 0 failures
 </pre></code>
 
-6. finally run <code>rails_best_practices</code>, you will see the "Not Use RAILS_ROOT" check takes effect. Cool!
+7. finally run <code>rails_best_practices</code>, you will see the "Not Use RAILS_ROOT" check takes effect. Cool!
