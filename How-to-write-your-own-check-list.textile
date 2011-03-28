@@ -2,7 +2,7 @@ For example, if we want to add our own check "Not Use RAILS_ROOT".
 
 1. add rails_best_practics to your Gemfile, it would be better to put it into test group.
 
-2. add a rspec for the check first at <code>spec/rails_best_practices/plugins/reviews/not_use_rails_root_review_rspec.rb</code>
+2. add a rspec for the check first at <code>spec/rails_best_practices/plugins/reviews/not_use_rails_root_review_spec.rb</code>
 
 <pre><code>
 require 'spec_helper'
