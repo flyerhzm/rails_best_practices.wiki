@@ -21,7 +21,7 @@ describe RailsBestPractices::Plugins::Reviews::NotUseRailsRootReview do
     EOF
     runner.review('app/models/user.rb', content)
     runner.should have(1).errors
-    runner.errors[0].to_s.should == "app/models/user.rb:4 - not use RAILS_ROOT"
+    runner.errors[0].to_s.should == "app/models/user.rb:3 - not use RAILS_ROOT"
   end
 
   it "should no not use RAILS_ROOT" do
@@ -98,12 +98,11 @@ module RailsBestPractices
   module Plugins
     module Reviews
       class NotUseRailsRootReview < RailsBestPractices::Reviews::Review
-        def interesting_nodes
-          [:const]
-        end
+        interesting_nodes :var_ref
+        interesting_files ALL_FILES
 
-        def start_const(node)
-          if s(:const, :RAILS_ROOT) == node
+        def start_var_ref(node)
+          if node.to_s == "RAILS_ROOT"
             add_error "not use RAILS_ROOT"
           end
         end
