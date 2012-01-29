@@ -1,123 +1,22 @@
 For example, if we want to add our own check "Not Use RAILS_ROOT".
 
 1. add rails_best_practics to your Gemfile, it would be better to put it into test group.
+"https://github.com/railsbp/rails-bestpractices.com/blob/master/Gemfile":https://github.com/railsbp/rails-bestpractices.com/blob/master/Gemfile
 
 2. add a rspec for the check first at <code>spec/rails_best_practices/plugins/reviews/not_use_rails_root_review_spec.rb</code>
-
-<pre><code>
-require 'spec_helper'
-require 'rails_best_practices'
-
-describe RailsBestPractices::Plugins::Reviews::NotUseRailsRootReview do
-  let(:runner) { RailsBestPractices::Core::Runner.new(:reviews => RailsBestPractices::Plugins::Reviews::NotUseRailsRootReview.new) }
-
-  it "should not use RAILS_ROOT" do
-    content =<<-EOF
-    class User
-      def check
-        RAILS_ROOT
-      end
-    end
-    EOF
-    runner.review('app/models/user.rb', content)
-    runner.should have(1).errors
-    runner.errors[0].to_s.should == "app/models/user.rb:3 - not use RAILS_ROOT"
-  end
-
-  it "should no not use RAILS_ROOT" do
-    content =<<-EOF
-    class User
-      def check
-        Rails.root
-      end
-    end
-    EOF
-    runner.review('app/models/user.rb', content)
-    runner.should have(0).errors
-  end
-end
-</code></pre>
+"https://github.com/railsbp/rails-bestpractices.com/blob/master/spec/rails_best_practices/plugins/reviews/not_use_rails_root_review_spec.rb":https://github.com/railsbp/rails-bestpractices.com/blob/master/spec/rails_best_practices/plugins/reviews/not_use_rails_root_review_spec.rb
 
 for your tests, you should at least write two cases, one is violation case, the other is correct one.
 
-3. add a skeleton check file at <code>lib/rails_best_practices/plugins/reviews/not_use_rails_root_review.rb</code>
-
-<pre><code>
-# encoding: utf-8
-require 'rails_best_practices/reviews/review'
-
-module RailsBestPractices
-  module Plugins
-    module Reviews
-      class NotUseRailsRootReview < RailsBestPractices::Reviews::Review
-        def debug
-        end
-      end
-    end
-  end
-end
-</code></pre>
-
-the debug method will output some useful debug info, I'm sure you will like it.
-
-4. run <code>rspec spec/rails_best_practices/plugins/reviews/not_use_rails_root_review_spec.rb</code>, you will see the tests failure.
-
-<pre><code>
-RailsBestPractices::Plugins::Reviews::NotUseRailsRootReview
-[s(:class, :User, nil, s(:scope, s(:defn, :check, s(:args), s(:scope, s(:block, s(:const, :RAILS_ROOT))))))]
-[s(:defn, :check, s(:args), s(:scope, s(:block, s(:const, :RAILS_ROOT))))]
-[s(:block, s(:const, :RAILS_ROOT))]
-[s(:const, :RAILS_ROOT)]
-  should not use RAILS_ROOT (FAILED - 1)
-[s(:class, :User, nil, s(:scope, s(:defn, :check, s(:args), s(:scope, s(:block, s(:call, s(:const, :Rails), :root, s(:arglist)))))))]
-[s(:defn, :check, s(:args), s(:scope, s(:block, s(:call, s(:const, :Rails), :root, s(:arglist)))))]
-[s(:block, s(:call, s(:const, :Rails), :root, s(:arglist)))]
-[s(:call, s(:const, :Rails), :root, s(:arglist))]
-[s(:const, :Rails)]
-  should no not use RAILS_ROOT
-
-Failures:
-  1) RailsBestPractices::Plugins::Reviews::NotUseRailsRootReview should not use RAILS_ROOT
-     Failure/Error: runner.should have(1).errors
-     expected 1 errors, got 0
-     # ./spec/rails_best_practices/plugins/reviews/not_use_rails_root_review_spec.rb:16:in `block (2 levels) in <top (required)>'
-
-Finished in 0.7679 seconds
-2 examples, 1 failure
-</code></pre>
-
-as I add the debug method, you will see what sexp nodes the rails_best_practices are parsing. In this example, I am only interested in node s(:const, RAILS_ROOT).
-
-5. so I change the implementation of <code>lib/rails_best_practices/plugins/reviews/not_use_rails_root_review.rb</code>
-
-<pre><code>
-# encoding: utf-8
-require 'rails_best_practices/reviews/review'
-
-module RailsBestPractices
-  module Plugins
-    module Reviews
-      class NotUseRailsRootReview < RailsBestPractices::Reviews::Review
-        interesting_nodes :var_ref
-        interesting_files ALL_FILES
-
-        def start_var_ref(node)
-          if node.to_s == "RAILS_ROOT"
-            add_error "not use RAILS_ROOT"
-          end
-        end
-      end
-    end
-  end
-end
-</code></pre>
+3. add a check file at <code>lib/rails_best_practices/plugins/reviews/not_use_rails_root_review.rb</code>
+"https://github.com/railsbp/rails-bestpractices.com/blob/master/lib/rails_best_practices/plugins/reviews/not_use_rails_root_review.rb":https://github.com/railsbp/rails-bestpractices.com/blob/master/lib/rails_best_practices/plugins/reviews/not_use_rails_root_review.rb
 
 <code>interesting_nodes</code> indicates what sexp node types this check file is interested.
 <code>interesting_files</code> indicates what files the check file is interested, default is all files.
 <code>start_xxx(node)</code> will be executed at the beginning of parsing xxx node type.
 <code>end_xxx(node)</code> will be executed at the end of parsing xxx node type.
 
-6. run <code>rspec spec/rails_best_practices/plugins/reviews/not_use_rails_root_review_spec.rb</code> again, you will see the tests passed.
+4. run <code>rspec spec/rails_best_practices/plugins/reviews/not_use_rails_root_review_spec.rb</code> again, you will see the tests passed.
 
 <pre><code>
 RailsBestPractices::Plugins::Reviews::NotUseRailsRootReview
@@ -128,4 +27,4 @@ Finished in 0.91176 seconds
 2 examples, 0 failures
 </pre></code>
 
-7. finally run <code>rails_best_practices</code>, you will see the "Not Use RAILS_ROOT" check takes effect. Cool!
+5. finally run <code>rails_best_practices</code>, you will see the "Not Use RAILS_ROOT" check takes effect. Cool!
