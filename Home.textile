@@ -1,57 +1,57 @@
 Please go to "https://rails-bestpractices.com":https://rails-bestpractices.com
 
-"How to write your own check list?":How-to-write-your-own-check-list
+"How to write your own check list?":wiki/How-to-write-your-own-check-list
 
 **Default Check list:**
 
 * Move code from Controller to Model
-## [-"Move finder to named_scope":Move-finder-to-named_scope-]
-## [-"Use model association":Use-model-association-]
-## [-"Use scope access":Use-scope-access-]
-## [-"Add model virtual attribute":Add-model-virtual-attribute-]
-## "Use model callback":Use-model-callback
-## [-"Replace Complex Creation with Factory Method":Replace-Complex-Creation-with-Factory-Method-]
-## [-"Move Model Logic into the Model":Move-Model-Logic-into-the-Model-]
-## "model.collection_model_ids (many-to-many)":model.collection_model_ids-(many-to-many)
-## "Nested Model Forms":Nested-Model-Forms
+## [-"Move finder to named_scope":wiki/Move-finder-to-named_scope-]
+## [-"Use model association":wiki/Use-model-association-]
+## [-"Use scope access":wiki/Use-scope-access-]
+## [-"Add model virtual attribute":wiki/Add-model-virtual-attribute-]
+## "Use model callback":wiki/Use-model-callback
+## [-"Replace Complex Creation with Factory Method":wiki/Replace-Complex-Creation-with-Factory-Method-]
+## [-"Move Model Logic into the Model":wiki/Move-Model-Logic-into-the-Model-]
+## "model.collection_model_ids (many-to-many)":wiki/model.collection_model_ids-(many-to-many)
+## "Nested Model Forms":wiki/Nested-Model-Forms
 
 * RESTful Conventions
-## [-"Overuse route customizations":Overuse-route-customizations-]
-## [-"Needless deep nesting":Needless-deep-nesting-]
-## [-"Not use default route":Not-use-default-route-]
+## [-"Overuse route customizations":wiki/Overuse-route-customizations-]
+## [-"Needless deep nesting":wiki/Needless-deep-nesting-]
+## [-"Not use default route":wiki/Not-use-default-route-]
 
 * Model
-## [-"Keep Finders on Their Own Model":Keep-Finders-on-Their-Own-Model-]
-## [-"Love named_scope":Love-named_scope-] # same as Move finder to named_scope
-## [-"the Law of Demeter":the-Law-of-Demeter-]
-## "DRY: metaprogramming":DRY:-Metaprogramming
-## "Extract into Module":Extract-into-Module
-## "Extract to composed class":Extract-to-composed-class
-## [-"Use Observer":Use-Observer-]
-## [-"Use Attribute Query":Use-Query-Attribute-]
+## [-"Keep Finders on Their Own Model":wiki/Keep-Finders-on-Their-Own-Model-]
+## [-"Love named_scope":wiki/Love-named_scope-] # same as Move finder to named_scope
+## [-"the Law of Demeter":wiki/the-Law-of-Demeter-]
+## "DRY: metaprogramming":wiki/DRY:-Metaprogramming
+## "Extract into Module":wiki/Extract-into-Module
+## "Extract to composed class":wiki/Extract-to-composed-class
+## [-"Use Observer":wiki/Use-Observer-]
+## [-"Use Attribute Query":wiki/Use-Query-Attribute-]
 
 * Mailer
-## [-"Use multipart/alternative as content_type of email":Use-multipart-alternative-as-content-type-of-email-]
+## [-"Use multipart/alternative as content_type of email":wiki/Use-multipart-alternative-as-content-type-of-email-]
 
 * Migration
-## [-"Isolating Seed Data":Isolating-Seed-Data-]
-## [-"Always add DB index":Always-add-DB-index-]
-## [-"Use Say with Time in Migrations":Use-Say-with-Time-in-Migrations-]
+## [-"Isolating Seed Data":wiki/Isolating-Seed-Data-]
+## [-"Always add DB index":wiki/Always-add-DB-index-]
+## [-"Use Say with Time in Migrations":wiki/Use-Say-with-Time-in-Migrations-]
 
 * Controller
-## [-"Use before_filter":Use-before_filter-]
+## [-"Use before_filter":wiki/Use-before_filter-]
 ## [-DRY Controller-] # not implement, use https://github.com/josevalim/inherited_resources
 
 * View
-## [-"Move code into controller":Move-code-into-controller-]
-## [-"Move code into model":Move-code-into-model-]
-## [-"Move code into helper":Move-code-into-helper-]
-## [-"Replace instance variable with local variable":Replace-instance-variable-with-local-variable-]
+## [-"Move code into controller":wiki/Move-code-into-controller-]
+## [-"Move code into model":wiki/Move-code-into-model-]
+## [-"Move code into helper":wiki/Move-code-into-helper-]
+## [-"Replace instance variable with local variable":wiki/Replace-instance-variable-with-local-variable-]
 ## [-Use Form Builder-] # not implement, use https://github.com/justinfrench/formtastic
 ## [-Organize Helper files-] # not implement, it's rails default behaviour
 
 * Deploy
-## [-"Dry bundler in capistrano":Dry-bundler-in-capistrano-]
+## [-"Dry bundler in capistrano":wiki/Dry-bundler-in-capistrano-]
 
 * Other
-## [-"Remove Trailing Whitespace":Remove-trailing-whitespace-]
+## [-"Remove Trailing Whitespace":wiki/Remove-trailing-whitespace-]
