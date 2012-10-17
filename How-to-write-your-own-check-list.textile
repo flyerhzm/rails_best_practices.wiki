@@ -1,6 +1,6 @@
 For example, if we want to add our own check "Use try".
 
-1. add rails_best_practics to your Gemfile, it would be better to put it into test group.
+1. add rails_best_practices to your Gemfile, it would be better to put it into test group.
 "https://github.com/railsbp/rails-bestpractices.com/blob/master/Gemfile":https://github.com/railsbp/rails-bestpractices.com/blob/master/Gemfile
 
 2. add a rspec for the check first at <code>spec/rails_best_practices/plugins/reviews/use_try_review_spec.rb</code>
