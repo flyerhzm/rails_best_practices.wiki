@@ -1,4 +1,4 @@
-Please go to "https://rails-bestpractices.com":https://rails-bestpractices.com
+Please go to "http://rails-bestpractices.com":http://rails-bestpractices.com
 
 "How to write your own check list?":wiki/How-to-write-your-own-check-list
 
